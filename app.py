@@ -11,7 +11,7 @@ import streamlit as st
 import numpy
 import time
 from PIL import Image
-from dotnev import load_dotnev
+from dotenv import load_dotenv
 
 
 #==========step 2 API KEYs=======
