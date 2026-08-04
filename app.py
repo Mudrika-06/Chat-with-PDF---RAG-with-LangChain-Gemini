@@ -54,7 +54,7 @@ def load_documents():
   # st.cache data: to load data only one time
   # st.cache_resource: to load resource only one time
 
-@st.cache resource
+@st.cache_resource
 def load_embedding():
   embeddings = HuggingFaceEmbeddings (model_name="all-MiniLM-L6-v2")
   return embeddings
