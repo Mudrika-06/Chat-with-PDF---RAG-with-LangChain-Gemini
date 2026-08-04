@@ -109,9 +109,6 @@ if user question:
   if st.button("Get Answer"):
     with st.spinner("Wait..."):
       st.write_stream(rag_chain.stream(user_question))
-    answer = rag_chain.invoke(user_question) 
-    st.markdown(answer)
-
-
+ 
 
 
